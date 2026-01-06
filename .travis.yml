@@ -2,7 +2,7 @@ language: ruby
 sudo: false
 
 rvm:
-  - 2.3.3
+  - 3.3.8
 
 notifications:
   email: false
@@ -12,6 +12,4 @@ script:
   - bundle exec rspec
 
 gemfile:
-  - Gemfile-rails-4.0.x
-  - Gemfile-rails-4.1.x
-  - Gemfile-rails-4.2.x
+  - Gemfile

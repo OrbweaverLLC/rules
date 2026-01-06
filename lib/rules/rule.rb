@@ -2,7 +2,9 @@ require 'rules/evaluators'
 require 'rules/parameters'
 
 module Rules
-  class Rule < ActiveRecord::Base
+  class Rule
+    include ::Mongoid::Document
+
     belongs_to :rule_set, class_name: 'Rules::RuleSet'
 
     validates :evaluator_key, presence: true, inclusion: {in: Evaluators.list.keys.map(&:to_s)}

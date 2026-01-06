@@ -2,7 +2,9 @@ require 'rules/has_rules'
 require 'rules/parameters/attribute'
 
 module Rules
-  class RuleSet < ActiveRecord::Base
+  class RuleSet
+    include ::Mongoid::Document
+
     belongs_to :source, polymorphic: true
 
     has_many :rules, class_name: 'Rules::Rule'

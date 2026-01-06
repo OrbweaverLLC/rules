@@ -6,14 +6,14 @@ source "http://rubygems.org"
 gemspec
 
 # jquery-rails is used by the dummy application
-gem "activeadmin", '1.0.0.pre2'
+gem "activeadmin"
 gem "coffee-rails"
-gem 'devise', '~> 3.2'
+gem 'devise'
 gem "formtastic"
 gem "haml"
 gem "jquery-rails"
 gem "sass-rails"
-gem "rails", '~> 4.1.0'
+gem "rails"
 
 gem "sqlite3", platforms: [:ruby, :mswin, :mingw]
 
